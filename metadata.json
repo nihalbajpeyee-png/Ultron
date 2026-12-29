@@ -1,0 +1,6 @@
+{
+  "name": "Ultron AI",
+  "description": "Personal AI assistant with voice wake word, camera vision, math & coding help, live game builder, real browser permissions control, and in-app security lock.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
